@@ -2,6 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro'
 import Jumbotron from '@/components/home/Jumbotron.astro'
 import Products from '@/components/home/Products.astro'
+import Author from '@/components/home/Author.astro'
 import {
   homePage,
   organization,
@@ -13,4 +14,5 @@ import {
 <BaseLayout jsonLd={[organization(), person(), website(), homePage()]}>
   <Jumbotron />
   <Products />
+  <Author />
 </BaseLayout>

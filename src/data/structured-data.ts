@@ -29,6 +29,7 @@ export const person = () => ({
   '@id': authorId,
   name: site.author.name,
   url: site.author.url,
+  image: absolute('/author-aurelien-grimaud.jpg'),
   jobTitle: `Founder of ${site.name}`,
   sameAs: [...site.author.sameAs],
   worksFor: { '@id': organizationId },
